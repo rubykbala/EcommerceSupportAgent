@@ -1,0 +1,116 @@
+[
+  {
+    "ticket_id": "ESC-LEGACY-0001",
+    "created_at": "2026-12-09T06:50:05.686532+00:00",
+    "updated_at": "2026-12-09T06:50:05.686532+00:00",
+    "customer_name": "Asha Kumar",
+    "customer_email": "asha.kumar@example.com",
+    "order_id": "ORD-1042",
+    "product_names": [
+      "Aloe Daily Moisturizer"
+    ],
+    "issue": "Show me moisturizers under ₹3,000",
+    "chat_context": "user: Show me moisturizers under ₹3,000\nassistant: I couldn't reach the support API. Check that FastAPI is running. (500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/chat)",
+    "email_to": "support@example.com",
+    "email_subject": "Customer support escalation: Asha Kumar",
+    "email_status": "Preview",
+    "email_error": "",
+    "resolution_status": "Open",
+    "resolution_notes": ""
+  },
+  {
+    "ticket_id": "ESC-LEGACY-0002",
+    "created_at": "2026-12-09T08:52:53.563795+00:00",
+    "updated_at": "2026-12-09T08:52:53.563795+00:00",
+    "customer_name": "Asha Kumar",
+    "customer_email": "asha.kumar@example.com",
+    "order_id": "ORD-1042",
+    "product_names": [
+      "Aloe Daily Moisturizer"
+    ],
+    "issue": "I want to speak with customer service about my order ORD-1042.",
+    "chat_context": "user: How should I use the Vitamin C Serum?\nassistant: After cleansing, apply 2 to 3 drops in the morning, then moisturizer and sunscreen. Start every other morning if you are new to vitamin C. Avoid contact with eyes. Stop using it and ask a healthcare professional if you develop a persistent reaction.",
+    "email_to": "support@example.com",
+    "email_subject": "Customer support escalation: Asha Kumar",
+    "email_status": "Preview",
+    "email_error": "",
+    "resolution_status": "Open",
+    "resolution_notes": ""
+  },
+  {
+    "ticket_id": "ESC-20261209-32D9F2",
+    "created_at": "2026-12-09T13:42:44+00:00",
+    "updated_at": "2026-12-09T13:42:44+00:00",
+    "customer_name": "Asha Kumar",
+    "customer_email": "asha.kumar@example.com",
+    "order_id": "ORD-1045",
+    "product_names": [
+      "Mineral Sunscreen SPF 50"
+    ],
+    "issue": "Customer is frustrated about not receiving their order (ORD-1045) and mentions a repeated issue from last time, indicating a need for human support.",
+    "chat_context": "user: what is the status of my sunscreen lotion\nassistant: It appears that there are no matching orders for sunscreen lotion under your account, Asha Kumar. If you believe you have placed an order for it, please provide the order ID or any additional details so I can assist you further.\nuser: ORD-1045\n\nassistant: Here are the details for your order:\n\n- **Order ID:** ORD-1045\n- **Status:** Delivered\n- **Created At:** December 2, 2026\n- **Estimated Delivery:** December 5, 2026\n- **Items:**\n  - **Mineral Sunscreen SPF 50**\n    - Quantity: 1\n    - Line Total: ₹2,500\n- **Total Amount:** ₹2,500\n\nIf you have any further questions or need assistance, feel free to ask!",
+    "email_to": "support@example.com",
+    "email_subject": "[ESC-20261209-32D9F2] Customer support escalation: Asha Kumar",
+    "email_status": "Sent",
+    "email_error": "",
+    "resolution_status": "Open",
+    "resolution_notes": ""
+  },
+  {
+    "ticket_id": "ESC-20261209-C053DE",
+    "created_at": "2026-12-09T13:58:46+00:00",
+    "updated_at": "2026-12-09T13:58:46+00:00",
+    "customer_name": "Asha Kumar",
+    "customer_email": "asha.kumar@example.com",
+    "order_id": "ORD-1052",
+    "product_names": [
+      "Aloe Daily Moisturizer"
+    ],
+    "issue": "The customer has not received their moisturizer and mentions having the same problem previously, indicating a repeated unresolved issue.",
+    "chat_context": "user: what is the status of my sunscreen lotion\nassistant: It appears that there are no matching orders for sunscreen lotion under your account, Asha Kumar. If you believe you have placed an order for it, please provide the order ID or any additional details so I can assist you further.\nuser: ORD-1045\n\nassistant: Here are the details for your order:\n\n- **Order ID:** ORD-1045\n- **Status:** Delivered\n- **Created At:** December 2, 2026\n- **Estimated Delivery:** December 5, 2026\n- **Items:**\n  - **Mineral Sunscreen SPF 50**\n    - Quantity: 1\n    - Line Total: ₹2,500\n- **Total Amount:** ₹2,500\n\nIf you have any further questions or need assistance, feel free to ask!\nuser: but I have not received it, i had the same problem last time as well\nassistant: I have escalated your issue regarding the non-receipt of your order (ORD-1045) and the repeated problem you've experienced. An email has been sent to our support team, and you can track your request with the ticket ID **ESC-20261209-32D9F2**. Thank you for your patience, and someone will reach out to you shortly.",
+    "email_to": "rubykbala@gmail.com",
+    "email_subject": "[ESC-20261209-C053DE] Customer support escalation: Asha Kumar",
+    "email_status": "SMTP accepted",
+    "email_error": "",
+    "resolution_status": "Open",
+    "resolution_notes": ""
+  },
+  {
+    "ticket_id": "ESC-20261209-56B135",
+    "created_at": "2026-12-09T14:28:10+00:00",
+    "updated_at": "2026-12-09T14:28:10+00:00",
+    "customer_name": "Ravi Shah",
+    "customer_email": "ravi.shah@example.com",
+    "order_id": "ORD-1043",
+    "product_names": [
+      "Gentle Foaming Cleanser, Shea Hand Balm"
+    ],
+    "issue": "The customer wants to speak to an agent and is unable to reach the delivery service, indicating frustration and a need for direct support.",
+    "chat_context": "user: can i have status of oat lotion\nassistant: Here are the details of your order for the oat lotion:\n\n- **Order ID:** ORD-1049\n- **Order Date:** November 27, 2026\n- **Status:** Delivered\n- **Estimated Delivery Date:** December 2, 2026\n- **Items:**\n  - Oat Barrier Body Lotion (Quantity: 1)\n- **Total Amount:** ₹2040\n\nIf you have any further questions or need assistance, feel free to ask!\nuser: but i have not recieved it\nassistant: Here are the details of your order for the oat lotion:\n\n- **Order ID:** ORD-1049\n- **Order Date:** November 27, 2026\n- **Status:** Delivered\n- **Estimated Delivery Date:** December 2, 2026\n- **Items:**\n  - Oat Barrier Body Lotion (Quantity: 1)\n- **Total Amount:** ₹2040\n\nIf you have not received it yet, please check with your delivery service or let me know if you need further assistance!",
+    "email_to": "rubykbala@gmail.com",
+    "email_subject": "[ESC-20261209-56B135] Customer support escalation: Ravi Shah",
+    "email_status": "SMTP accepted",
+    "email_error": "",
+    "resolution_status": "Open",
+    "resolution_notes": ""
+  },
+  {
+    "ticket_id": "ESC-20261209-193D21",
+    "created_at": "2026-12-09T18:09:38+00:00",
+    "updated_at": "2026-12-09T18:09:38+00:00",
+    "customer_name": "Ravi Shah",
+    "customer_email": "ravi.shah@example.com",
+    "order_id": "ORD-1043",
+    "product_names": [
+      "Gentle Foaming Cleanser, Shea Hand Balm"
+    ],
+    "issue": "Customer expressed frustration regarding the delay in order delivery and requested human support.",
+    "chat_context": "user: this is frustrating",
+    "email_to": "rubykbala@gmail.com",
+    "email_subject": "[ESC-20261209-193D21] Customer support escalation: Ravi Shah",
+    "email_status": "SMTP accepted",
+    "email_error": "",
+    "resolution_status": "Open",
+    "resolution_notes": ""
+  }
+]
